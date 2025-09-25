@@ -1,0 +1,16 @@
+h1 {
+    text-align: center;
+    font-size: 40px;
+    letter-spacing: 10px;
+}
+
+.productos{
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.producto{
+    border: 1px solid #ccc;
+    padding: 10px;
+    width: 25%;
+}
